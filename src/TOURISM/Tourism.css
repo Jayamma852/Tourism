@@ -1,0 +1,111 @@
+.cards-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin: 20px;
+}
+
+.card {
+  position: relative;
+  width: 300px;
+  background:fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+}
+
+.card_image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card_title {
+  padding: 15px;
+}
+
+.book-now-button {
+  background: #4aacf7;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin: 15px 0;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  width: 100px;
+}
+
+.book-now-button:hover {
+  background: #45a049;
+}
+
+.booking-form-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.booking-form {
+  background: #eae7ea;
+  padding: 30px;
+  border-radius: 10px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.booking-form h2 {
+  margin-bottom: 20px;
+}
+
+.booking-form form label {
+  display: block;
+  text-align: left;
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.booking-form input {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  border: 1px solid #347810;
+  border-radius: 5px;
+}
+
+.submit-button,
+.close-button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  margin: 10px 5px;
+  cursor: pointer;
+}
+
+.submit-button {
+  background: #59a4d2;
+  color: #fff;
+}
+
+.close-button {
+  background: #f44336;
+  color: #fff;
+}
+
+.submit-button:hover {
+  background: #45a049;
+}
+
+.close-button:hover {
+  background: #963f3f;
+}

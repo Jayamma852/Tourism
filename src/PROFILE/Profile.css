@@ -1,0 +1,60 @@
+.profile-page {
+    padding: 20px;
+    text-align: center;
+    background: #9595bc;
+    font-family: Arial, sans-serif;
+  }
+  
+  .profile-title {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #9a5c5c;
+  }
+  
+  .profile-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .profile-card {
+    background: #c394e3;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .profile-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+  
+  .profile-image img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+  }
+  
+  .profile-name {
+    font-size: 1.5em;
+    color: #222;
+  }
+  
+  .profile-role {
+    font-size: 1.2em;
+    color: #581313;
+    margin: 10px 0;
+  }
+  
+  .profile-description {
+    font-size: 1em;
+    color: #a93f3f;
+    margin-top: 10px;
+    line-height: 1.5;
+  }
+  

@@ -1,0 +1,92 @@
+/* Navbar styles */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0a0a0aea;
+  padding: 10px 10px;
+  color: white;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  margin: 8px;
+  padding: 0px;
+}
+
+.menu ul li {
+  margin-right: 70px;
+}
+
+.menu ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+.search-and-toggle {
+  display: flex;
+  align-items: center;
+}
+
+.search-bar {
+  padding: 5px;
+  margin-right: 0px;
+  border: none;
+  border-radius: 50px;
+}
+
+.toggle-sidebar-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Sidebar styles */
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -250px;
+  width: 50px;
+  height: 100%;
+  background-color: #333;
+  color: white;
+  transition: right 0.3s ease;
+  z-index: 1000;
+  padding: 50px;
+}
+
+.sidebar.open {
+  right: 0;
+}
+
+.sidebar .close-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 35px 0;
+}
+
+.sidebar ul li a {
+  color: white;
+  text-decoration: none;
+}

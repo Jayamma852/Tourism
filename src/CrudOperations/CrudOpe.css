@@ -1,0 +1,58 @@
+.crud-container {
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table, th, td {
+  border: 1px solid #aaa;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+}
+
+
+button {
+  padding: 3px 6px;       /* smaller padding for smaller buttons */
+  margin-right: 4px;      /* space between buttons */
+  font-size: 12px;        /* smaller text */
+  white-space: nowrap;    /* prevent text wrapping */
+  cursor: pointer;
+  border-radius: 3px;     /* slightly rounded corners */
+  border: 1px solid #9dd6a4; /* optional: subtle border */
+  background-color: #c2e9c4; /* light background */
+  transition: background-color 0.2s;
+}
+button {
+  width: 60px;            /* fixed width */
+  height: 28px;           /* fixed height */
+  padding: 3px 6px;       /* keep padding to maintain inner spacing */
+  margin-right: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  cursor: pointer;
+  border-radius: 3px;
+  border: 1px solid #9dd6a4;
+  background-color: #76d77b;
+  transition: background-color 0.2s;
+  box-sizing: border-box; /* includes padding and border in the width/height */
+}
+
+button:hover {
+  background-color: #adbdaa;
+}
+
+
+button:hover {
+  background-color: #adbdaa;
+}
+
+.form {
+  margin-bottom: 15px;
+}
